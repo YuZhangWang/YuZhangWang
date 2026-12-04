@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">YuZhangWang's GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 40, Total Commits  : 1068, Total PRs: 34, Total PRs Reviewed: 0, Total Issues: 36, Total Discussions Answered: 2, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 40, Total Commits  : 1086, Total PRs: 37, Total PRs Reviewed: 0, Total Issues: 36, Total Discussions Answered: 2, Contributed to (last year): 3</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 137.5757888162136;
+        stroke-dashoffset: 135.77932056396781;
       }
     }
   
@@ -146,7 +146,7 @@
           Top
         </text>
         <text x="-5" y="12" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="percentile-rank-value" class="rank-percentile-text">
-          54.7%
+          54.0%
         </text>
       
         </g>
@@ -195,7 +195,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >34</text>
+      >37</text>
     </g>
   </g><g transform="translate(0, 84)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -255,7 +255,7 @@
         x="219.01"
         y="12.5"
         data-testid="contribs"
-      >0</text>
+      >3</text>
     </g>
   </g>
     </svg>
